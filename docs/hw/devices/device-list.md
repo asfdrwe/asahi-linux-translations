@@ -4,7 +4,7 @@ summary:
   Asahi Linux が対応済みもしくは対応する意図のある機器の一覧
 ---
 
-2026/10/4時点の[Devices](https://github.com/AsahiLinux/docs/blob/main/docs/hw/devices/device-list.md)の翻訳
+2026/11/17時点の[Devices](https://github.com/AsahiLinux/docs/blob/main/docs/hw/devices/device-list.md)の翻訳
 
 ---
 Asahi Linuxが対応しようとしている機器の一覧です。製品とSoCはDeviceTreeと適合しているかに使用されます。
@@ -66,8 +66,13 @@ Asahi Linuxが対応しようとしている機器の一覧です。製品とSoC
 | MacBook Pro (16インチ, M5 Pro, 2026) | Mac17,8 | J716sAP | T6050
 | MacBook Pro (14インチ, M5 Max, 2026) | Mac17,7 | J714cAP | T6051
 | MacBook Pro (16インチ, M5 Max, 2026) | Mac17,6 | J716cAP | T6051
+| MacBook Pro (14インチ PROLED XDR, M5 Pro, 2026) | Mac17,13 | K114sAP | T6050
+| MacBook Pro (16インチ PROLED XDR, M5 Pro, 2026) | Mac17,12 | K116sAP | T6050
+| MacBook Pro (14インチ PROLED XDR, M5 Max, 2026) | Mac17,11 | K114cAP | T6050
+| MacBook Pro (16インチ PROLED XDR, M5 Max, 2026) | Mac17,10 | K116cAP | T6050
 | MacBook Air (13インチ, M5, 2026) | Mac17,3 | J813AP | T8142
 | MacBook Air (15インチ, M5, 2026) | Mac16,4 | J815AP | T8142
 | Mac Studio (M5 Max, 2026) | Mac17,14 | J775cAP | T6051
 | Mac Studio (M5 Ultra, 2026) | Mac17,15 | J775dAP | T6052
 | Mac mini (M6, 2026) | Mac18,5 | J873gAP | T8152
+| MacBook Pro (14インチ, M6, 2026) | Mac18,1 | J804AP | T8152
