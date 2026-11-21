@@ -549,6 +549,34 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        注釈
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="注釈">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cpuidle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        cpuidle状況
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1679,9 +1707,9 @@
 
   <h1>M3シリーズ機能対応</h1>
 
-<p>2026/10/4時点の<a href="https://github.com/AsahiLinux/docs/blob/main/docs/platform/feature-support/m3.md">m3</a>の翻訳</p>
+<p>2026/11/17時点の<a href="https://github.com/AsahiLinux/docs/blob/main/docs/platform/feature-support/m3.md">m3</a>の翻訳</p>
 <hr />
-<p>このページでは、現存するすべてのM3シリーズ(M3, M3 Pro, M3 Max)のApple Silicon Macで現在対応してている機能と、
+<p>このページでは、現存するすべてのM3シリーズ(M3, M3 Pro, M3 Max, M3 Ultra)のApple Silicon Macで現在対応してている機能と、
 その上流の状況について詳しく説明します。表は次のように解釈されます:</p>
 <ul>
 <li><strong>kernel release, 例 6.0:</strong> 機能はこのリリースの時点で上流に取り込み済み</li>
@@ -1713,9 +1741,9 @@
 <tbody>
 <tr>
 <td>DCP</td>
-<td style="text-align: center;">作業中</td>
-<td style="text-align: center;">作業中</td>
-<td style="text-align: center;">作業中</td>
+<td style="text-align: center;">linux-asashi</td>
+<td style="text-align: center;">linux-asahi</td>
+<td style="text-align: center;">linux-asahi</td>
 <td style="text-align: center;">未着手</td>
 </tr>
 <tr>
@@ -1733,11 +1761,25 @@
 <td style="text-align: center;">未着手</td>
 </tr>
 <tr>
-<td>Thunderbolt</td>
-<td style="text-align: center;">作業中</td>
-<td style="text-align: center;">作業中</td>
-<td style="text-align: center;">作業中</td>
+<td>Thunderbolt(Base)</td>
+<td style="text-align: center;">linux-asahi</td>
+<td style="text-align: center;">linux-asahi</td>
+<td style="text-align: center;">linux-asahi</td>
 <td style="text-align: center;">未着手</td>
+</tr>
+<tr>
+<td>Thunderbolt PCIe Adaptor</td>
+<td style="text-align: center;">作業中</td>
+<td style="text-align: center;">作業中</td>
+<td style="text-align: center;">作業中</td>
+<td style="text-align: center;">作業中</td>
+</tr>
+<tr>
+<td>Thunderbolt DP Adaptor</td>
+<td style="text-align: center;">作業中</td>
+<td style="text-align: center;">作業中</td>
+<td style="text-align: center;">作業中</td>
+<td style="text-align: center;">作業中</td>
 </tr>
 <tr>
 <td>DP Alt Mode</td>
@@ -1762,10 +1804,10 @@
 </tr>
 <tr>
 <td>NVMe</td>
-<td style="text-align: center;">linux-asahi</td>
-<td style="text-align: center;">linux-asahi</td>
-<td style="text-align: center;">linux-asahi</td>
-<td style="text-align: center;">未着手</td>
+<td style="text-align: center;">linux-asahi (7.5)</td>
+<td style="text-align: center;">linux-asahi (7.5)</td>
+<td style="text-align: center;">linux-asahi (7.5)</td>
+<td style="text-align: center;">linux-asahi (7.5)</td>
 </tr>
 <tr>
 <td>PCIe</td>
@@ -1783,10 +1825,10 @@
 </tr>
 <tr>
 <td>cpuidle</td>
-<td style="text-align: center;">linux-asahi</td>
-<td style="text-align: center;">linux-asahi</td>
-<td style="text-align: center;">linux-asahi</td>
-<td style="text-align: center;">linux-asahi</td>
+<td style="text-align: center;">linux-asahi (<a href="#cpuidle">注釈</a>)</td>
+<td style="text-align: center;">linux-asahi (<a href="#cpuidle">注釈</a>)</td>
+<td style="text-align: center;">linux-asahi (<a href="#cpuidle">注釈</a>)</td>
+<td style="text-align: center;">linux-asahi (<a href="#cpuidle">注釈</a>)</td>
 </tr>
 <tr>
 <td>Suspend/sleep</td>
@@ -1948,9 +1990,9 @@
 </tr>
 <tr>
 <td>メインディスプレイ</td>
-<td style="text-align: center;">ブートフレームバッファ - linux-asahi、完全対応 - 作業中</td>
-<td style="text-align: center;">ブートフレームバッファ - linux-asahi、完全対応 - 作業中</td>
-<td style="text-align: center;">ブートフレームバッファ - linux-asahi、完全対応 - 作業中</td>
+<td style="text-align: center;">linux-asahi</td>
+<td style="text-align: center;">linux-asahi</td>
+<td style="text-align: center;">linux-asahi</td>
 </tr>
 <tr>
 <td>キーボード</td>
@@ -1972,9 +2014,9 @@
 </tr>
 <tr>
 <td>輝度調整</td>
-<td style="text-align: center;">作業中</td>
-<td style="text-align: center;">作業中</td>
-<td style="text-align: center;">作業中</td>
+<td style="text-align: center;">linux-asahi</td>
+<td style="text-align: center;">linux-asahi</td>
+<td style="text-align: center;">linux-asahi</td>
 </tr>
 <tr>
 <td>バッテリー情報</td>
@@ -1997,7 +2039,7 @@
 <tr>
 <td>HDMI 出力</td>
 <td style="text-align: center;">-</td>
-<td style="text-align: center;">作業中</td>
+<td style="text-align: center;">linux-asahi</td>
 <td style="text-align: center;">-</td>
 </tr>
 <tr>
@@ -2061,12 +2103,12 @@
 </tr>
 <tr>
 <td>DeviceTree</td>
-<td style="text-align: center;">linux-asahi (7.3)</td>
-<td style="text-align: center;">linux-asahi (7.3)</td>
+<td style="text-align: center;">7.3</td>
+<td style="text-align: center;">7.3</td>
 </tr>
 <tr>
 <td>メインディスプレイ</td>
-<td style="text-align: center;">ブートフレームバッファ - linux-asahi、完全対応 - 作業中</td>
+<td style="text-align: center;">linux-asahi</td>
 <td style="text-align: center;">-</td>
 </tr>
 <tr>
@@ -2076,7 +2118,7 @@
 </tr>
 <tr>
 <td>キーボードバックライト</td>
-<td style="text-align: center;">linux-asahi (7.3)</td>
+<td style="text-align: center;">7.3</td>
 <td style="text-align: center;">-</td>
 </tr>
 <tr>
@@ -2097,27 +2139,27 @@
 <tr>
 <td>WiFi</td>
 <td style="text-align: center;">linux-asahi</td>
-<td style="text-align: center;">作業中</td>
+<td style="text-align: center;">linux-asahi</td>
 </tr>
 <tr>
 <td>Bluetooth</td>
 <td style="text-align: center;">linux-asahi</td>
-<td style="text-align: center;">作業中</td>
+<td style="text-align: center;">linux-asahi</td>
 </tr>
 <tr>
 <td>HDMI 出力</td>
-<td style="text-align: center;">作業中</td>
+<td style="text-align: center;">linux-asahi</td>
 <td style="text-align: center;">作業中</td>
 </tr>
 <tr>
 <td>3.5mm ジャック</td>
 <td style="text-align: center;">linux-asahi</td>
-<td style="text-align: center;">未着手</td>
+<td style="text-align: center;">linux-asahi</td>
 </tr>
 <tr>
 <td>スピーカー</td>
 <td style="text-align: center;">linux-asahi</td>
-<td style="text-align: center;">未着手</td>
+<td style="text-align: center;">linux-asahi</td>
 </tr>
 <tr>
 <td>マイク</td>
@@ -2132,12 +2174,12 @@
 <tr>
 <td>SD card slot</td>
 <td style="text-align: center;">linux-asahi</td>
-<td style="text-align: center;">作業中</td>
+<td style="text-align: center;">linux-asahi</td>
 </tr>
 <tr>
 <td>10Gbps Ethernet</td>
 <td style="text-align: center;">-</td>
-<td style="text-align: center;">作業中</td>
+<td style="text-align: center;">linux-asahi</td>
 </tr>
 <tr>
 <td>TouchID</td>
@@ -2147,6 +2189,12 @@
 </tbody>
 </table>
 <p>注: 多くのペリフェラルはDARTやPCIe 対応に依存</p>
+<h5 id="_2">注釈<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h5>
+<h6 id="cpuidle">cpuidle状況<a class="headerlink" href="#cpuidle" title="Permanent link">&para;</a></h6>
+<p>ARM 機器上の一部の電源管理機能は、PSCI インターフェースを介して制御されます。カーネルには PSCI と通信する特定の方法がありますが、これは Apple Silicon と互換性がありません。
+そのため、最善の進め方を見出すには上流メンテナとの議論が必要です。ですが、この議論が2年間実現しなかったことを踏まえ、Asahi Linux にこの機能をもたらすために、WFI/WFE 命令を直接呼び出すドライバをハックして作成するという決定がなされました。
+これはエネルギー認識スケジューリングと組み合わせることで、ノートパソコンの UX を大幅に改善し、マシンに触って熱くなる問題を解決するとともに、バッテリー寿命を大幅に向上させます。
+これは決して上流に取り込まれることはありませんが、このハックして作られたドライバはいつか近い将来不要になるでしょう。</p>
 
 
 
