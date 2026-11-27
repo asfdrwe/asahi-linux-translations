@@ -2,7 +2,7 @@
 title: Mac キーボードレイアウト問題
 ---
 
-2026/3/19時点の[kb-layout-issues](https://github.com/AsahiLinux/docs/blob/main/docs/platform/kb-layout-issues.md)の翻訳
+2026/11/25時点の[kb-layout-issues](https://github.com/AsahiLinux/docs/blob/main/docs/platform/kb-layout-issues.md)の翻訳
 
 訳注: キーボードの問題を報告するときは英語でAsahi Linuxの文書サイトにPRを送ってください。
 
@@ -335,6 +335,44 @@ swap_fn_leftctrl:0
 swap_opt_cmd:0
 6.10.6-401.asahi.fc40.aarch64+16k
 Apple MacBook Air (M1, 2020)
+00
+0d
+```
+
+## ISO - ロシア語 - M1 MBP 2020
+* XKBキーボードのベストレイアウト/バリアント: **Russian (RU)**
+  
+数字の並ぶ行を『1行目』として数えます。 Asahi Linux と macOS の違いは以下の通りです。
+  
+*(シフトなし):*  
+  
+* 1行目, key 1:   ё to >  
+* 3行目, last key:   \ to ё  
+* 4行目, key 1:   / to ]  
+* 4行目, last key:   . to /  
+  
+*(シフトあり):*  
+  
+* 1行目, key 1:   Ё to <  
+* 1行目, key 5:   ; to %  
+* 1行目, key 6:   % to :  
+* 1行目, key 7:   : to ,  
+* 1行目, key 8:   ? to .  
+* 1行目, key 9:   * to ;  
+* 3行目, last key:   / to Ё  
+* 4行目, key 1:   | to [  
+* 4行目, lasy key:   , to ?  
+
+### システム構成
+```
+fnmode:3
+iso_layout:-1
+swap_ctrl_cmd:0
+swap_fn_leftctrl:0
+swap_opt_cmd:0
+xkeyboard-config-2.48-4.fc45.noarch
+7.3.4-401.asahi.fc45.aarch64+16k
+Apple MacBook Pro (13-inch, M1, 2020)
 00
 0d
 ```
