@@ -1588,7 +1588,7 @@
 
   <h1>Mac キーボードレイアウト問題</h1>
 
-<p>2026/3/19時点の<a href="https://github.com/AsahiLinux/docs/blob/main/docs/platform/kb-layout-issues.md">kb-layout-issues</a>の翻訳</p>
+<p>2026/11/25時点の<a href="https://github.com/AsahiLinux/docs/blob/main/docs/platform/kb-layout-issues.md">kb-layout-issues</a>の翻訳</p>
 <p>訳注: キーボードの問題を報告するときは英語でAsahi Linuxの文書サイトにPRを送ってください。</p>
 <hr />
 <p>つまるところ、Linux上でのMacのキーボードレイアウトは完全にめちゃくちゃです。私たちは直したいと思っています。
@@ -1874,6 +1874,42 @@ swap_fn_leftctrl:0
 swap_opt_cmd:0
 6.10.6-401.asahi.fc40.aarch64+16k
 Apple MacBook Air (M1, 2020)
+00
+0d
+</code></pre>
+<h5 id="iso-m1-mbp-2020">ISO - ロシア語 - M1 MBP 2020<a class="headerlink" href="#iso-m1-mbp-2020" title="Permanent link">&para;</a></h5>
+<ul>
+<li>XKBキーボードのベストレイアウト/バリアント: <strong>Russian (RU)</strong></li>
+</ul>
+<p>数字の並ぶ行を『1行目』として数えます。 Asahi Linux と macOS の違いは以下の通りです。</p>
+<p><em>(シフトなし):</em>  </p>
+<ul>
+<li>1行目, key 1:   ё to &gt;  </li>
+<li>3行目, last key:    to ё  </li>
+<li>4行目, key 1:   / to ]  </li>
+<li>4行目, last key:   . to /  </li>
+</ul>
+<p><em>(シフトあり):</em>  </p>
+<ul>
+<li>1行目, key 1:   Ё to &lt;  </li>
+<li>1行目, key 5:   ; to %  </li>
+<li>1行目, key 6:   % to :  </li>
+<li>1行目, key 7:   : to ,  </li>
+<li>1行目, key 8:   ? to .  </li>
+<li>1行目, key 9:   * to ;  </li>
+<li>3行目, last key:   / to Ё  </li>
+<li>4行目, key 1:   | to [  </li>
+<li>4行目, lasy key:   , to ?  </li>
+</ul>
+<h6 id="_13">システム構成<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h6>
+<pre><code>fnmode:3
+iso_layout:-1
+swap_ctrl_cmd:0
+swap_fn_leftctrl:0
+swap_opt_cmd:0
+xkeyboard-config-2.48-4.fc45.noarch
+7.3.4-401.asahi.fc45.aarch64+16k
+Apple MacBook Pro (13-inch, M1, 2020)
 00
 0d
 </code></pre>
