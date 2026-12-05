@@ -1,6 +1,6 @@
 [Progress Report: Linux 7.3](https://asahilinux.org/2026/11/progress-report-7-3/)の非公式日本語訳です。
 
-訳注: 公式ページへのリンクは対応する日本語訳ページへのリンクに変更
+訳注: 公式ページへのリンクは対応する日本語訳ページへのリンクに変更。この記事について[Apple Silicon Mac へ Linux を移植するプロジェクトに関するメモ](https://qiita.com/asfdrwe/items/8152e7e22cdb2a61b9fb)が参考になると思います(2026/12/5追記)。
 
 ---
 # 進捗報告：Linux 7.3
